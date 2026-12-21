@@ -4,3 +4,5 @@
 # System/tool-specific ignores
 .directory
 *~
+.godot/
+fonts/*.font.import
